@@ -17,7 +17,9 @@ while running == True:
                 running = False
 
     if state == "MAIN_MENU":
-        main_menu(screen, events)
+        state = main_menu(screen, events)
+    elif state == "EXIT":
+        running = False
     pygame.display.flip()
     clock.tick(60)
 
